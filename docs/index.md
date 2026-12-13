@@ -6,17 +6,13 @@ hide:
 <h1 style="font-size: 70px; margin-bottom: 30px; font-weight: 100">Tianshu Huang</h1>
 
 <div class="callout">
-  <span class="callout__eyebrow">Fall 2027 &middot; Machine Learning &middot; Sensing &middot; Cyber-Physical Systems</span>
   <p class="callout__title">On the Academic Job Market!</p>
   <p>I'm seeking tenure-track faculty positions starting Fall 2027. I'm excited to share my work and future research plans with prospective colleagues and departments; feel free to reach out if you'd like to connect!</p>
 
-  <!--
   <div class="callout__links">
-    <a href="#">CV</a>
-    <a href="#">Research Statement</a>
-    <a href="#">Teaching Statement</a>
+    <a href="resources/tianshu_huang_research_statement.pdf" target="_blank">Research Statement</a>
+    <a href="resources/tianshu_huang_cv.pdf" target="_blank">CV</a>
   </div>
-  -->
 </div>
 
 <img src="/assets/profile.jpg" align="left" style="width: calc(min(300px, 40%));"></img>
