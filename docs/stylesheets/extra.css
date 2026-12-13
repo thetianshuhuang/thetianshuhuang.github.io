@@ -22,7 +22,7 @@
     --site-muted: #6b7280;
     --site-line: #e5e7eb;
     --site-chip: #f3f4f6;
-    --site-accent: #2563eb;
+    --site-accent: #2a5bc6;
     --site-glass: rgba(255, 255, 255, .78);
     --md-default-bg-color: var(--site-bg);
     --md-typeset-color: #1f2937;
@@ -113,12 +113,17 @@
     background: transparent !important; border: none; font-size: .76rem; line-height: 1.55;
     padding-top: .7em; padding-bottom: .7em;
 }
-.md-typeset summary strong { color: var(--site-fg); font-weight: 600; }
-/** Publications: condensed, no research-area icon */
-.md-typeset details.pub { margin: .8em 0; }
-.md-typeset details.pub > summary { padding-top: .5em; padding-bottom: .5em; line-height: 1.45; }
-[dir=ltr] .md-typeset details.pub > summary { padding-left: .6rem; }
-.md-typeset details.pub > summary::before { display: none; }
+.md-typeset summary strong { font-weight: 600; }
+/** Publications */
+.md-typeset details.pub, .md-typeset .admonition.pub { margin: .8em 0; }
+.md-typeset details.pub > summary, .md-typeset .admonition.pub > .admonition-title { padding-top: .5em; padding-bottom: .5em; line-height: 1.45; }
+[dir=ltr] .md-typeset details.pub > summary, [dir=ltr] .md-typeset .admonition.pub > .admonition-title { padding-left: .6rem; }
+.md-typeset details.pub > summary::before, .md-typeset .admonition.pub > .admonition-title::before { display: none; }
+/** Non-expandable publications (no body): match summary text weight */
+.md-typeset .admonition.pub > .admonition-title { font-weight: normal; }
+.md-typeset .admonition.pub > .admonition-title strong { font-weight: 600; }
+/** Keep each author name (and its marker) on one line */
+.md-typeset .pub .author { white-space: nowrap; }
 
 .md-typeset .grid.cards > ul > li { border-radius: 12px; border-color: var(--site-line); }
 .md-footer-meta { background: transparent; border-top: 1px solid var(--site-line); }

@@ -144,17 +144,13 @@ publications:
     tag: radar
     figure: dart.svg
     authors:
-    - Tianshu Huang:*1
-    - John Miller:*12
-    - Akarsh Prabhakara:1
-    - Tao Jin:1
-    - Tarana Laroia:1
-    - Zico Kolter:12
-    - Anthony Rowe:12
-    affiliations:
-      "*": Equal Contribution
-      1: Carnegie Mellon University
-      2: Bosch Research
+    - Tianshu Huang:*
+    - John Miller:*
+    - Akarsh Prabhakara
+    - Tao Jin
+    - Tarana Laroia
+    - Zico Kolter
+    - Anthony Rowe
     url: https://wiselabcmu.github.io/dart/
     resources:
       Paper: https://arxiv.org/abs/2403.03896

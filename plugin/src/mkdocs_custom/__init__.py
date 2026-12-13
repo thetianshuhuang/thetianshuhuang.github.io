@@ -44,14 +44,16 @@ class CollaboratorsPlugin(BasePlugin[CollaboratorsConfig]):
             config.plugins['collaborators'].config)  # type: ignore
 
         def replace_pattern(match: re.Match[str]) -> str:
-            name = match.group(1).split(":")[0]
+            name, _, marker = match.group(1).partition(":")
+            # Escape '*' so adjacent markers aren't parsed as emphasis.
+            suffix = marker.replace('*', '&ast;')
             if name == plugin_cfg.name:
-                return f"**{name}**"
+                return f"**{name}**{suffix}"
             elif name in self.collaborators:
                 url = self.collaborators[name]
-                return f"[{name}]({url})"
+                return f"[{name}]({url}){suffix}"
             else:
-                return name
+                return f"{name}{suffix}"
 
         pattern = re.compile(r"\[([^\[\]]*?)\]\[\?\]")
         return pattern.sub(replace_pattern, markdown)

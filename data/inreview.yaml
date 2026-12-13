@@ -1,0 +1,102 @@
+publications:
+  tartanstar:
+    title: "Tartan\\*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data"
+    shorttitle: Tartan*
+    url: https://tartanstar.github.io/
+    venue: "*In Review*"
+    tag: radar
+    summary: A large-scale multimodal dataset collected with a handheld rig integrating lidar, stereo RGB, mmWave radar, thermal, and event cameras.
+    figure: tartanstar.webp
+    authors:
+    - Jui-Te Huang:*
+    - Parv Maheshwari:*
+    - Tianshu Huang:*
+    - Jihwan Kim
+    - Eungchang Mason Lee
+    - Ayaan Shaikh
+    - Gunhee Shin
+    - Kritan Bhandari
+    - Mayuri Murugan
+    - Trevor Chartier
+    - Geethika Hemkumar
+    - Bill Chang
+    - Jiting Cai
+    - Brian Ebiyau
+    - Xiang Fei
+    - Sejun Ahn
+    - Hyeokjoon Kwon
+    - Nicholas Leone
+    - Junbin Yuan
+    - Michael Kaess
+    - Shehryar Khattak
+    - Sebastian Scherer
+    - Wenshan Wang
+    - Anthony Rowe
+
+  grtv2:
+    title: "Training Stronger Radar Foundation Models via Phase-Aware Masked Reconstruction"
+    shorttitle: GRTv2
+    venue: "*In Review*"
+    tag: radar
+    # summary: "By using self-supervised pretraining via phase-aware masked reconstruction and leveraging context scaling via temporal history, we train GRTv2: a family of radar foundation models equivalent to training GRT with 20x more data."
+    # figure: grtv2.webp
+    authors:
+    - Tianshu Huang
+    - Zhaowei Zhang
+    - Jui-Te Huang
+    - Anthony Rowe
+
+  reim:
+    title: "ReImagining Complex Radar Spectrum with Scene-Conditioned Diffusion"
+    shorttitle: ReIm
+    venue: "*In Review*"
+    tag: radar
+    authors:
+    - Jui-Te Huang
+    - Tianshu Huang
+    - Zhaowei Zhang
+    - John Miller
+    - Jiayi Wang
+    - Michael Kaess
+    - Anthony Rowe
+
+  skein:
+    title: "Complex-Domain Neural Radar Compression for Byte-Efficient Learning"
+    shorttitle: Skein
+    venue: "*In Review*"
+    tag: radar
+    authors:
+    - Zhaowei Zhang
+    - Tianshu Huang
+    - Jui-Te Huang
+    - Akarsh Prabhakara
+    - Anthony Rowe
+
+  uwbsense:
+    title: "Learning to Perceive with Ultra-Wideband Radar"
+    shorttitle: UWBSense
+    venue: "*In Review*"
+    tag: radar
+    authors:
+    - Jihwan Kim
+    - Tianshu Huang
+    - Ayaan Shaikh
+    - Jui-Te Huang
+    - Evren Gokcen
+    - Sudershan Boovaraghavan
+    - Anthony Rowe
+
+  unrio:
+    title: "UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry"
+    shorttitle: UNRIO
+    url: https://un-rio.github.io/UNRIO/
+    venue: "*In Review*"
+    comment: "**Best Student Poster, Radar in Robotics Workshop, ICRA 2026**"
+    tag: radar
+    summary: "Instead of using lossy point clouds, we estimate ego-velocity directly from unfiltered mmWave I/Q signals using GRT as a base model."
+    figure: unrio.svg
+    authors:
+    - Jui-Te Huang
+    - Tianshu Huang
+    - Anthony Rowe
+    - Michael Kaess

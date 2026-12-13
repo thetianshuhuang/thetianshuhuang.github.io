@@ -1,6 +1,7 @@
 {% for label, paper in publications.items() %}
+{%- set has_body = paper.summary or paper.resources or paper.figure %}
 
-??? {{ paper.tag }} pub "
+{{ "???" if has_body else "!!!" }} {{ paper.tag }} pub "
 {%- if paper.url -%}
 [**{{ paper.title }}**]({{ paper.url }})
 {%- else -%}
@@ -8,7 +9,7 @@
 {%- endif -%}
 <br>
 {%- for author in paper.authors -%}
-[{{ author }}][?]{% if not loop.last %}, {% endif %}{%- endfor -%}
+<span class='author'>[{{ author }}][?]</span>{% if not loop.last %}, {% endif %}{%- endfor -%}
 <br>{{ paper.venue_long if paper.venue_long else paper.venue }}
 {%- if paper.comment -%}
 <span class="sep">&bullet;</span>{{ paper.comment }}
