@@ -42,17 +42,15 @@ extra_css:
   - stylesheets/extra.css
 
 plugins:
-- photos:
-    index: data/photos.yaml
-- template:
-    context: ./data
-    templates: ./templates
-- collaborators:
-    index: data/people.yaml
 - glightbox:
     manual: true
 
 markdown_extensions:
+  - site_ext:
+      data: data
+      templates: templates
+      people: data/people.yaml
+      me: Tianshu Huang
   - attr_list
   - def_list
   - md_in_html
