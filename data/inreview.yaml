@@ -3,7 +3,6 @@ publications:
     title: "Tartan\\*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data"
     shorttitle: Tartan*
     url: https://tartanstar.github.io/
-    venue: "*In Review*"
     tag: radar
     summary: A large-scale multimodal dataset collected with a handheld rig integrating lidar, stereo RGB, mmWave radar, thermal, and event cameras.
     figure: tartanstar.webp
@@ -36,7 +35,6 @@ publications:
   grtv2:
     title: "Training Stronger Radar Foundation Models via Phase-Aware Masked Reconstruction"
     shorttitle: GRTv2
-    venue: "*In Review*"
     tag: radar
     # summary: "By using self-supervised pretraining via phase-aware masked reconstruction and leveraging context scaling via temporal history, we train GRTv2: a family of radar foundation models equivalent to training GRT with 20x more data."
     # figure: grtv2.webp
@@ -49,7 +47,6 @@ publications:
   reim:
     title: "ReImagining Complex Radar Spectrum with Scene-Conditioned Diffusion"
     shorttitle: ReIm
-    venue: "*In Review*"
     tag: radar
     authors:
     - Jui-Te Huang
@@ -63,7 +60,6 @@ publications:
   skein:
     title: "Complex-Domain Neural Radar Compression for Byte-Efficient Learning"
     shorttitle: Skein
-    venue: "*In Review*"
     tag: radar
     authors:
     - Zhaowei Zhang
@@ -75,7 +71,6 @@ publications:
   uwbsense:
     title: "Learning to Perceive with Ultra-Wideband Radar"
     shorttitle: UWBSense
-    venue: "*In Review*"
     tag: radar
     authors:
     - Jihwan Kim
@@ -85,18 +80,3 @@ publications:
     - Evren Gokcen
     - Sudershan Boovaraghavan
     - Anthony Rowe
-
-  unrio:
-    title: "UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry"
-    shorttitle: UNRIO
-    url: https://un-rio.github.io/UNRIO/
-    venue: "*In Review*"
-    comment: "**Best Student Poster, Radar in Robotics Workshop, ICRA 2026**"
-    tag: radar
-    summary: "Instead of using lossy point clouds, we estimate ego-velocity directly from unfiltered mmWave I/Q signals using GRT as a base model."
-    figure: unrio.svg
-    authors:
-    - Jui-Te Huang
-    - Tianshu Huang
-    - Anthony Rowe
-    - Michael Kaess

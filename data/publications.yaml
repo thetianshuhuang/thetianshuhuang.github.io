@@ -1,4 +1,19 @@
 publications:
+  unrio:
+    title: "UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry"
+    shorttitle: UNRIO
+    url: https://un-rio.github.io/UNRIO/
+    venue: "RA-L & ICRA 2027 (to appear)"
+    comment: "**Best Student Poster, Radar in Robotics Workshop @ ICRA 2026**"
+    tag: radar
+    summary: "Instead of using lossy point clouds, we estimate ego-velocity directly from unfiltered mmWave I/Q signals using GRT as a base model."
+    figure: unrio.svg
+    authors:
+    - Jui-Te Huang
+    - Tianshu Huang
+    - Anthony Rowe
+    - Michael Kaess
+
   istc:
     title: "Implicit Surface Compression &mdash; with Good Old Discrete Cosine Transform and Motion Compensation"
     shorttitle: ISTC
