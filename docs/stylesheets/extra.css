@@ -61,6 +61,9 @@
 .md-header__option .md-header__button { color: var(--site-muted); transition: color .2s; }
 .md-header__option .md-header__button:hover { color: var(--site-fg); opacity: 1; }
 .md-header__option .md-header__button svg { width: .8rem; height: .8rem; }
+html { scrollbar-gutter: auto; }
+/* Empty without repo_url; would push the palette toggle under the tabs */
+.md-header__source { display: none; }
 @media screen and (min-width: 76.25em) {
     .md-tabs {
         position: fixed; top: 0; left: 0; right: 0; z-index: 5;
@@ -71,7 +74,7 @@
     /* Material hides tabs once scrolled past; they live in the header now */
     .md-tabs[hidden] .md-tabs__link { opacity: 1; transform: none; transition: none; }
     .md-tabs__item { height: 2.4rem; }
-    .md-tabs__link { margin-top: .75rem; font-size: .68rem; font-weight: 500; opacity: 1; color: var(--site-muted); }
+    .md-tabs__link { margin-top: .75rem; font-size: .68rem; font-weight: 400; opacity: 1; color: var(--site-muted); }
     .md-tabs__item--active .md-tabs__link, .md-tabs__link:hover { color: var(--site-fg); }
 }
 
@@ -212,3 +215,6 @@
     color: var(--md-default-fg-color--light);
     font-weight: normal;
 }
+
+/* Gallery caption sources, read by GLightbox; its own CSS that hides them loads late */
+.glightbox-desc { display: none !important; }
