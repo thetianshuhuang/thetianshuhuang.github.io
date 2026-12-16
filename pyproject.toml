@@ -7,9 +7,7 @@ dependencies = [
     "pillow>=11.2.1",
     "pyyaml>=6.0.2",
     "tqdm>=4.67.1",
-    "mkdocs>=1.6.1",
-    "mkdocs-material>=9.6.14",
-    "mkdocs-glightbox>=0.4.0",
+    "zensical==0.1.6",
     "site_ext",
 ]
 requires-python = ">= 3.15"
