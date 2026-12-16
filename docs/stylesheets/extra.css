@@ -100,8 +100,11 @@ html { scrollbar-gutter: auto; }
 
 .md-content img { border-radius: 12px; }
 .md-content img[align="left"] { margin-right: 1.5em; }
-/* Paragraphs beside the photo stay in one column instead of wrapping under it */
-.md-content p:has(> img[align="left"]) ~ p { display: flow-root; }
+/* On wide screens, paragraphs beside the photo stay in one column instead of
+   leaving a line or two wrapped under it; narrower screens wrap normally */
+@media screen and (min-width: 76.25em) {
+    .md-content p:has(> img[align="left"]) ~ p { display: flow-root; }
+}
 
 /** Cards for collapsibles: neutral border, color only on the icon */
 .md-typeset details, .md-typeset .admonition {
